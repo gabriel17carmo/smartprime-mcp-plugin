@@ -1,0 +1,34 @@
+{
+  "name": "smartprime",
+  "displayName": "SmartPrime",
+  "version": "1.0.0",
+  "description": "Connect Cursor and Grok Bot to SmartPrime to read tasks, energy, Magic Plan, reviews, groups, analytics, and notifications, and to create or update tasks.",
+  "author": {
+    "name": "Gabriel Carmo"
+  },
+  "homepage": "https://smartprime.app",
+  "repository": "https://github.com/gabriel17carmo/smartprime-mcp-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["smartprime", "tasks", "productivity", "planning", "mcp"],
+  "category": "productivity",
+  "tags": ["smartprime", "tasks", "productivity", "mcp"],
+  "mcpServers": "./mcp.json"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
